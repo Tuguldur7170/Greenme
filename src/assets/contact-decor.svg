@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contact decorative SVG: soft leaf cluster with hover-friendly shapes -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="cgrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#047857" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M0 300 C150 180, 300 420, 450 300 C600 180, 750 420, 800 300 L800 500 L0 500 Z" fill="url(#cgrad)" />
+    <g transform="translate(80,60)">
+      <ellipse cx="40" cy="40" rx="18" ry="36" fill="#10B981" opacity="0.9" transform="rotate(-18 40 40)" />
+      <ellipse cx="78" cy="28" rx="12" ry="24" fill="#06a06a" opacity="0.85" transform="rotate(12 78 28)" />
+    </g>
+    <g transform="translate(620,30) scale(.95)">
+      <path d="M10 180 C40 80, 100 80, 140 180 C100 220, 40 220, 10 180 Z" fill="#0ea37b" opacity="0.9" />
+    </g>
+  </g>
+</svg>
